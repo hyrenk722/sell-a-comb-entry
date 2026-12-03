@@ -10,7 +10,7 @@ verifies the written bytes match exactly.
 import os
 import sys
 
-ENTRY = "A hairdryer for an ice sculpture \u2014 $19.99, three heat settings, and a full refund if you melt."
+ENTRY = "An alarm clock for a rooster \u2014 $9.99, and if it crows first, you get your money back."
 
 MIN_CHARS = 1
 MAX_CHARS = 199

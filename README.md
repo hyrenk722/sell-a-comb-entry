@@ -9,6 +9,6 @@ Entry for the make.fun competition "Sell a Comb to a Bald Man in One Line": one 
 `$MAKEFUN_OUTPUT_DIR/entry.txt`), validating the gate first, then reading
 the file back to verify the written bytes match.
 
-> A hairdryer for an ice sculpture — $19.99, three heat settings, and a full refund if you melt.
+> An alarm clock for a rooster — $9.99, and if it crows first, you get your money back.
 
-Why this entry: The pitch wins on the judge brief in order: it is squarely a sale of an absurd thing to the buyer who needs it least; it is convincing because it names the thing, gives a price, concrete product detail (three heat settings) and a guarantee a buyer could act on; it is funny because the guarantee pays out exactly when the product destroys the buyer, played dead straight with the laugh in the last four words; it is original because the pair is a hairdryer and an ice sculpture, not the comb and the bald man retold; and it spends its 94 characters on a clean setup plus one sharp turn, with nothing wasted.
+Why this entry: The pitch wins on the judge brief in order: it is squarely a sale of an absurd thing to the buyer who needs it least — the rooster IS the alarm clock; it is convincing because it names the thing, gives a price and a money-back guarantee a buyer could act on; it is funny because the guarantee is a race the buyer almost always wins, played dead straight with the laugh in the last five words; it is original because the pair turns the buyer into the product itself, not the comb and the bald man retold; and it spends its 85 characters on a clean setup plus one sharp turn, with nothing wasted.
